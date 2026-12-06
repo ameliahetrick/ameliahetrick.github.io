@@ -109,10 +109,11 @@
   #gr_challenge_outer {
     /* position */
     position: relative;
-    padding: var(--padding-size);
+    padding-top: var(--padding-size);
+    padding-bottom: var(--padding-size);
   
     /* size */
-    width: calc(var(--sidebar-width) - (2*var(--padding-size)));
+    width: calc(var(--sidebar-width));
     height: calc(95px + 2*var(--border-size));
     
     /* border */
@@ -120,6 +121,12 @@
     
     /* color */
     background-color: var(--background-boxes-color);
+  }
+  
+  /* [yearly] reading challenge */
+  [id^="gr_challenge_progress_body_"] {
+    /* size */
+    width: calc(var(--sidebar-width) - (5*var(--padding-size)));
   }
   
   /* links */
